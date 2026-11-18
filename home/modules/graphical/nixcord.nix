@@ -27,6 +27,10 @@
         youtubeAdblock.enable = true;
         mediaPlaybackSpeed.enable = true;
         pinIcon.enable = true;
+        statusWhileActive = {
+          enable = true;
+          statusToSet = "online";
+        };
       };
     };
   };
