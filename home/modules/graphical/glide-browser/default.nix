@@ -1,8 +1,10 @@
+{ config, ... }:
+
 {
   home.file.".config/glide/glide.ts".source = ./glide.ts;
   programs.glide-browser = {
     enable = true;
-    # configPath = "${config.xdg.configHome}/mozilla/firefox";
+    nativeMessagingHosts = [ config.programs.keepassxc.package ];
     policies = {
       DisableTelemetry = true;
       DisableFirefoxStudies = true;

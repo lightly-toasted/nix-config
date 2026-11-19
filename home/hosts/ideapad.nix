@@ -21,6 +21,7 @@
     ../modules/graphical/tofi.nix
     ../modules/graphical/udiskie.nix
     ../modules/graphical/xdg.nix
+    ../modules/graphical/keepassxc.nix
   ]  ++ (
     let
       modulesPath = ../modules;
