@@ -18,6 +18,7 @@
         ApplicationTheme = "dark";
       };
       Security = {
+        QuickUnlock = false;
         ClearClipboard = true;
         ClearClipboardTimeout = 15;
         LockDatabaseIdle = true;
