@@ -1,4 +1,4 @@
-{ inputs, ... }:
+{ inputs, config, ... }:
 
 {
   imports = [
@@ -32,6 +32,15 @@
     username = "toast";
     homeDirectory = "/home/toast";
     stateVersion = "24.11";
+  };
+
+  sops.secrets = {
+    "syncthing/ideapad/key" = {};
+    "syncthing/ideapad/cert" = {};
+  };
+  services.syncthing = {
+    key = config.sops.secrets."syncthing/ideapad/key".path;
+    cert = config.sops.secrets."syncthing/ideapad/cert".path;
   };
 
   nixpkgs.config.allowUnfree = true;

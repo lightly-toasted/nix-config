@@ -1,4 +1,4 @@
-{ inputs, ... }:
+{ inputs, config, ... }:
 {
   imports = [
     inputs.nixvim.homeModules.nixvim
@@ -21,6 +21,15 @@
     username = "toast";
     homeDirectory = "/home/toast";
     stateVersion = "24.11";
+  };
+
+  sops.secrets = {
+    "syncthing/nixos/key" = {};
+    "syncthing/nixos/cert" = {};
+  };
+  services.syncthing = {
+    key = config.sops.secrets."syncthing/nixos/key".path;
+    cert = config.sops.secrets."syncthing/nixos/cert".path;
   };
 
   nixpkgs.config.allowUnfree = true;
