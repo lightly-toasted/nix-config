@@ -8,6 +8,7 @@
     inputs.niri-flake.homeModules.niri
     inputs.glide.homeModules.default
 
+
     ../modules/graphical/waybar
     ../modules/graphical/cliphist.nix
     ../modules/graphical/dunst.nix

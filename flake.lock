@@ -142,6 +142,26 @@
         "type": "github"
       }
     },
+    "mozid": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1771793506,
+        "narHash": "sha256-2wV29yBjq3DytCfh7gGGe4HSyDPbmmvqsuWbXBSIG3c=",
+        "owner": "tupakkatapa",
+        "repo": "mozid",
+        "rev": "8e28335bd15c83f83408cf0542a465d1d1b0e8ae",
+        "type": "github"
+      },
+      "original": {
+        "owner": "tupakkatapa",
+        "repo": "mozid",
+        "type": "github"
+      }
+    },
     "niri-flake": {
       "inputs": {
         "niri-stable": "niri-stable",
@@ -419,6 +439,7 @@
         "glide": "glide",
         "home-manager": "home-manager",
         "lanzaboote": "lanzaboote",
+        "mozid": "mozid",
         "niri-flake": "niri-flake",
         "nix-flatpak": "nix-flatpak",
         "nixcord": "nixcord",

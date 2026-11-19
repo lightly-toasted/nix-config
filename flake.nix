@@ -42,6 +42,10 @@
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.home-manager.follows = "home-manager";
     };
+    mozid = {
+      url = "github:tupakkatapa/mozid";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs = { self, nixpkgs, home-manager, nixos-hardware, ... } @ inputs:
@@ -95,6 +99,7 @@
               pkgs.git
               pkgs.just
               pkgs.nh
+              inputs.mozid.packages.${system}.default
             ];
           };
         }
