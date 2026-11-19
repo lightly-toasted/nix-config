@@ -47,11 +47,16 @@
       spawn-at-startup = [
         { argv = [ "waybar" ]; }
         { argv = [ "glide" ]; }
+        { argv = [ "keepassxc" "--minimized" ]; }
       ];
 
       screenshot-path = "/data/Backup/Screenshots/Screenshot from %Y-%m-%d %H-%M-%S.png";
 
       window-rules = [
+        {
+          matches = [ { app-id = "^keepassxc$"; } ];
+          open-focused = false;
+        }
         {
           matches = [ { app-id = "^glide$"; title = "^Picture-in-Picture$"; } ];
           open-floating = true;
@@ -80,6 +85,7 @@
         "Mod+Q".action.spawn = "kitty";
         "Mod+C".action.close-window = [];
         "Mod+E".action.spawn = "thunar";
+        "Mod+P".action.spawn = "keepassxc";
         "Mod+R".action.spawn = ["tofi-drun" "--drun-launch=true"];
 
         "Mod+H".action.focus-column-or-monitor-left = []; 
