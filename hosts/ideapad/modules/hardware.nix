@@ -8,7 +8,7 @@
   boot.initrd.availableKernelModules = [ "xhci_pci" "ahci" "nvme" "usb_storage" "sd_mod" ];
   boot.initrd.kernelModules = [ ];
   boot.kernelModules = [ "kvm-intel" ];
-  boot.kernelParams = [ "i915.enable_guc=3" ];
+  boot.kernelParams = [ "i915.enable_guc=3" "acpi_mask_gpe=0x6E" ];
   boot.extraModulePackages = [ ];
 
   fileSystems."/" =
