@@ -29,5 +29,9 @@
     virtualHosts."gluetun.ts.700457.xyz".extraConfig = ''
       reverse_proxy localhost:3007
     '';
+    # Scrutiny
+    virtualHosts."scrutiny.ts.700457.xyz".extraConfig = ''
+      reverse_proxy localhost:${toString config.services.scrutiny.settings.web.listen.port}
+    '';
   };
 }
