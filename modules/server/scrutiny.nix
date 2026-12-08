@@ -20,6 +20,7 @@
     };
     collector = {
       enable = true;
+      schedule = "hourly";
       settings.api.endpoint = "http://localhost:3008";
     };
   };
