@@ -50,6 +50,7 @@
       ../../modules/server/restic-rest-server.nix
       ../../modules/server/gluetun.nix
       ../../modules/server/scrutiny.nix
+      ../../modules/server/forgejo-runner.nix
 
       ./modules/services/caddy.nix
       ./modules/services/snapserver.nix
