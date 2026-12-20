@@ -45,7 +45,6 @@
       };
 
       spawn-at-startup = [
-        { argv = [ "waybar" ]; }
         { argv = [ "glide" ]; }
         { argv = [ "keepassxc" "--minimized" ]; }
       ];
