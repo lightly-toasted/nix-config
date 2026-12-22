@@ -51,6 +51,7 @@
       ../../modules/server/gluetun.nix
       ../../modules/server/scrutiny.nix
       ../../modules/server/forgejo-runner.nix
+      ../../modules/server/switchbot-server
 
       ./modules/services/caddy.nix
       ./modules/services/snapserver.nix
